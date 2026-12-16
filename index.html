@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taller de Investigación Empírica con IA · Lima o remoto</title>
-  <meta name="description" content="Taller en 2 sesiones — presenciales en Lima o remotas. Aprende a obtener datos de páginas web y PDFs, y a visualizarlos usando IA — sin necesidad de ser programador. Cohortes recurrentes.">
+  <title>Taller de Investigación Empírica con IA · 23 y 30 de enero, remoto</title>
+  <meta name="description" content="Taller remoto en 2 sesiones: sábados 23 y 30 de enero de 2027. Aprende a obtener datos de páginas web y archivos PDF, a visualizarlos y a publicarlos en tu propia plataforma web con IA, sin necesidad de ser programador.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -13,8 +13,8 @@
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Taller de Investigación Empírica con IA · Lima o remoto">
-  <meta property="og:description" content="Aprende a obtener datos de páginas web y PDFs, y a visualizarlos usando IA — sin necesidad de ser programador.">
+  <meta property="og:title" content="Taller de Investigación Empírica con IA · 23 y 30 de enero, remoto">
+  <meta property="og:description" content="Aprende a obtener datos de páginas web y PDFs, a visualizarlos y a publicarlos en tu propia plataforma web con IA, sin necesidad de ser programador.">
   <meta property="og:image" content="https://curso.matiasfaure.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Taller de Investigación Empírica con IA">
-  <meta name="twitter:description" content="Aprende a obtener datos de páginas web y PDFs, y a visualizarlos usando IA — sin necesidad de ser programador. 2 sesiones presenciales (Lima) o remotas.">
+  <meta name="twitter:description" content="Aprende a obtener datos de páginas web y PDFs, a visualizarlos y a publicarlos en tu propia plataforma web con IA, sin necesidad de ser programador. Remoto, 23 y 30 de enero.">
   <meta name="twitter:image" content="https://curso.matiasfaure.com/images/og-image.png">
   <meta name="twitter:creator" content="@mati_faure">
 
@@ -588,10 +588,7 @@
       width: 110px; height: 110px;
       border: 1px solid var(--border);
       background: var(--bg-card2);
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--display);
-      font-size: 2.2rem; font-weight: 900;
-      color: var(--accent);
+      object-fit: cover;
       flex-shrink: 0;
     }
     .instructor-name {
@@ -971,6 +968,36 @@
       .tweet-card-date { font-size: 0.6rem; }
     }
 
+    /* ── MODELOS 3D ── */
+    .container-ancho { max-width: 1120px; }
+    .escena-portada { display: none; width: 112%; height: 360px; margin: 0.6rem -6% 0; cursor: grab; touch-action: pan-y; }
+    .con-3d .escena-portada { display: block; }
+    .con-3d .hero-visual .term-body { min-height: 212px; }
+    .con-3d .hero-visual .term-chart { display: none; }
+    .escena-titulo { display: none; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; color: var(--text-dim); text-align: center; min-height: 1.6em; }
+    .con-3d .escena-titulo { display: block; }
+    .casos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .caso { background: var(--bg); display: flex; flex-direction: column; }
+    .caso-modelo { display: none; position: relative; background: radial-gradient(ellipse at 50% 62%, #1d2442 0%, #10152a 58%, var(--bg) 100%); }
+    .con-3d .caso-modelo { display: block; }
+    .caso-modelo canvas { display: block; width: 100%; height: 340px; cursor: grab; touch-action: pan-y; }
+    .escena-portada:active, .caso-modelo canvas:active { cursor: grabbing; }
+    .modelo-rotulo { position: absolute; left: 1.6rem; bottom: 0.9rem; font-family: var(--mono); font-size: 0.7rem; color: var(--accent); pointer-events: none; font-variant-numeric: tabular-nums; }
+    .caso-texto { padding: 1.4rem 1.6rem 1.8rem; }
+    .caso-doble { grid-column: 1 / -1; display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; }
+    @media (max-width: 760px) {
+      .caso-doble { display: flex; }
+      .casos-grid { grid-template-columns: 1fr; }
+      .caso-modelo canvas { height: 290px; }
+    }
+    @media (max-width: 560px) {
+      .con-3d .hero-visual .term-body { min-height: 250px; }
+      .escena-portada { height: 270px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .hero *, .term-window { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
+    }
+
     /* ── SCROLLBAR ── */
     ::-webkit-scrollbar { width: 3px; }
     ::-webkit-scrollbar-track { background: var(--bg); }
@@ -982,7 +1009,7 @@
 <!-- NAV -->
 <nav>
   <span class="nav-title">Taller de Investigación Empírica con IA</span>
-  <a href="https://wa.me/51964847543?text=Hola%2C%20quiero%20registrar%20mi%20inter%C3%A9s%20en%20el%20Taller%20de%20Investigaci%C3%B3n%20Emp%C3%ADrica%20con%20IA" target="_blank" class="nav-cta">
+  <a href="https://wa.me/51964847543?text=Hola%2C%20quiero%20inscribirme%20en%20el%20Taller%20de%20Investigaci%C3%B3n%20Emp%C3%ADrica%20con%20IA%20del%2023%20y%2030%20de%20enero" target="_blank" class="nav-cta">
     <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     Consultas al 964 847 543
   </a>
@@ -993,7 +1020,7 @@
   <div class="hero-wrap">
 
     <div class="hero-content">
-      <p class="hero-eyebrow">Taller en 2 sesiones · Presencial en Lima o remoto</p>
+      <p class="hero-eyebrow">Taller remoto en 2 sesiones · 23 y 30 de enero</p>
 
       <div>
         <div class="hero-question">
@@ -1011,7 +1038,7 @@
       </div>
 
       <p class="hero-sub">
-        Aprende a obtener datos de páginas web y archivos PDF, y a visualizarlos, usando la IA efectivamente — sin necesidad de ser programador.
+        Aprende a obtener datos de páginas web y archivos PDF, a visualizarlos y a publicarlos en tu propia plataforma web, usando la IA efectivamente — sin necesidad de ser programador.
       </p>
 
       <div class="hero-audience">
@@ -1025,9 +1052,9 @@
       </div>
 
       <div class="hero-meta">
-        <div class="meta-item">Modalidad <strong>Presencial (Lima) o remoto</strong></div>
+        <div class="meta-item">Modalidad <strong>Remoto, en vivo</strong></div>
         <div class="meta-item">Duración <strong>2 sesiones · 4h c/u</strong></div>
-        <div class="meta-item">Próxima cohorte <strong>Consulta fechas</strong></div>
+        <div class="meta-item">Fechas <strong>Sábados 23 y 30 de enero, 9 am – 1 pm</strong></div>
       </div>
     </div>
 
@@ -1039,6 +1066,8 @@
         </div>
         <div class="term-body" id="term-body"></div>
       </div>
+      <canvas class="escena-portada" id="escena-portada" role="img" aria-label="Modelo 3D: documentos sueltos que se ordenan en columnas hasta formar un gráfico"></canvas>
+      <p class="escena-titulo" id="escena-titulo" aria-live="off"></p>
     </div>
 
   </div>
@@ -1079,44 +1108,44 @@
         <div class="modulo-name">Vocabulario & el mundo digital</div>
       </div>
       <div class="modulo-card">
-        <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
-        <div class="modulo-num">02</div>
-        <div class="modulo-name">Terminal</div>
-      </div>
-      <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></div>
-        <div class="modulo-num">03</div>
+        <div class="modulo-num">02</div>
         <div class="modulo-name">LLMs & automatización</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
-        <div class="modulo-num">04</div>
-        <div class="modulo-name">Claude Code</div>
+        <div class="modulo-num">03</div>
+        <div class="modulo-name">Claude Code en tu computadora</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
-        <div class="modulo-num">05</div>
+        <div class="modulo-num">04</div>
         <div class="modulo-name">Estructura y lectura de datos</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-        <div class="modulo-num">06</div>
+        <div class="modulo-num">05</div>
         <div class="modulo-name">Scrapeo web</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-        <div class="modulo-num">07</div>
+        <div class="modulo-num">06</div>
         <div class="modulo-name">Extracción de PDFs</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/><line x1="3" y1="20" x2="21" y2="20"/></svg></div>
-        <div class="modulo-num">08</div>
+        <div class="modulo-num">07</div>
         <div class="modulo-name">Visualización</div>
       </div>
       <div class="modulo-card">
         <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div class="modulo-num">08</div>
+        <div class="modulo-name">Estadística y verificación</div>
+      </div>
+      <div class="modulo-card">
+        <div class="modulo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="2" y1="8" x2="22" y2="8"/><line x1="6" y1="17" x2="6" y2="13"/><line x1="10" y1="17" x2="10" y2="11"/><line x1="15" y1="12" x2="19" y2="12"/><line x1="15" y1="16" x2="19" y2="16"/></svg></div>
         <div class="modulo-num">09</div>
-        <div class="modulo-name">Precauciones estadísticas</div>
+        <div class="modulo-name">Tu propia plataforma web</div>
       </div>
     </div>
   </div>
@@ -1126,42 +1155,49 @@
 
 <!-- DATASETS -->
 <section>
-  <div class="container">
+  <div class="container container-ancho">
     <p class="section-label reveal">Ejemplos reales</p>
     <h2 class="reveal">Vamos a analizar</h2>
-    <div class="datasets-list reveal">
-      <div class="dataset-item">
-        <span class="dataset-tag">Elec</span>
-        <div class="dataset-body">
+    <div class="casos-grid reveal">
+      <div class="caso">
+        <div class="caso-modelo"><canvas data-modelo="anfora" role="img" aria-label="Modelo 3D: ánfora con actas que se convierten en datos"></canvas><span class="modelo-rotulo" aria-hidden="true"></span></div>
+        <div class="caso-texto">
           <div class="dataset-name">Data de elecciones</div>
-          <div class="dataset-desc">La ONPE no ofrece una API pública, aunque su portal consume una internamente. Aprenderás a descubrir esos endpoints ocultos y consumirlos directamente.</div>
+          <div class="dataset-desc">La página de resultados de la ONPE pide sus datos a una dirección que no se ve en pantalla. Aprenderás a encontrar esas direcciones y a reconocer cuándo un sitio permite la descarga automática y cuándo no.</div>
         </div>
       </div>
-      <div class="dataset-item">
-        <span class="dataset-tag">Cong</span>
-        <div class="dataset-body">
+      <div class="caso">
+        <div class="caso-modelo"><canvas data-modelo="hemiciclo" role="img" aria-label="Modelo 3D: hemiciclo de 130 escaños que se colorean según el voto"></canvas><span class="modelo-rotulo" aria-hidden="true"></span></div>
+        <div class="caso-texto">
           <div class="dataset-name">Data del Congreso</div>
-          <div class="dataset-desc">Las votaciones del Pleno solo existen como PDFs semiestructurados. Aprenderás a automatizar la descarga de miles de actas y a extraer los votos individuales con precisión.</div>
+          <div class="dataset-desc">El nuevo Congreso de dos cámaras publica sus proposiciones y mociones en un buscador, con el detalle en PDF. Aprenderás a descargar la lista completa, sacar datos de los documentos y comprobar que no falte nada.</div>
         </div>
       </div>
-      <div class="dataset-item">
-        <span class="dataset-tag">API</span>
-        <div class="dataset-body">
+      <div class="caso">
+        <div class="caso-modelo"><canvas data-modelo="llave" role="img" aria-label="Modelo 3D: una llave abre un candado y salen datos"></canvas><span class="modelo-rotulo" aria-hidden="true"></span></div>
+        <div class="caso-texto">
           <div class="dataset-name">API con autenticación</div>
           <div class="dataset-desc">Las APIs profesionales exigen credenciales y aplican límites de uso. Dominarás el flujo completo — obtener claves, firmar requests y operar dentro de sus rate limits.</div>
         </div>
       </div>
-      <div class="dataset-item">
-        <span class="dataset-tag">Min</span>
-        <div class="dataset-body">
+      <div class="caso">
+        <div class="caso-modelo"><canvas data-modelo="tajo" role="img" aria-label="Modelo 3D: tajo minero donde se marcan registros página por página"></canvas><span class="modelo-rotulo" aria-hidden="true"></span></div>
+        <div class="caso-texto">
           <div class="dataset-name">Data del REINFO</div>
-          <div class="dataset-desc">El Ministerio de Energía y Minas expone el REINFO únicamente a través de un buscador, sin descarga masiva. Aprenderás a paginarlo sistemáticamente y reconstruir el dataset completo.</div>
+          <div class="dataset-desc">El Ministerio de Energía y Minas expone el REINFO únicamente a través de un buscador, sin descarga masiva. Aprenderás a recorrerlo página por página hasta reconstruir la tabla completa.</div>
+        </div>
+      </div>
+      <div class="caso caso-doble">
+        <div class="caso-modelo"><canvas data-modelo="pagina" role="img" aria-label="Modelo 3D: una página web que se arma bloque por bloque, con gráfico, mapa y tabla"></canvas><span class="modelo-rotulo" aria-hidden="true"></span></div>
+        <div class="caso-texto">
+          <div class="dataset-name">Tu propia plataforma</div>
+          <div class="dataset-desc">Los datos que extraigas terminan en una página web tuya, con gráficos, filtros y una tabla para consultarlos. Aprenderás a pedírsela al agente, a revisar que sus cifras coincidan con tus datos y a publicarla con un enlace.</div>
         </div>
       </div>
     </div>
 
     <p class="datasets-note reveal">
-      <strong>Importante:</strong> estas fuentes son casos emblemáticos elegidos porque cada una ilustra un tipo de problema que se repite en muchísimas otras — APIs sin documentar, PDFs semiestructurados, portales sin descarga masiva, autenticación obligatoria. Los métodos que aprendas acá aplican directamente a los datos que tú necesites para tus propios proyectos.
+      <strong>Importante:</strong> estas fuentes son casos emblemáticos elegidos porque cada una ilustra un tipo de problema que se repite en muchísimas otras — APIs sin documentar, PDFs semiestructurados, portales sin descarga masiva, autenticación obligatoria. Los métodos que aprendas aquí aplican directamente a los datos que tú necesites para tus propios proyectos.
     </p>
   </div>
 </section>
@@ -1236,15 +1272,15 @@
   <div class="container">
     <p class="section-label reveal">Quién dicta</p>
     <div class="instructor-wrap reveal">
-      <div class="instructor-avatar">MF</div>
+      <img class="instructor-avatar" src="images/perfil-bio.jpg" width="110" height="110" alt="Matias Faure">
       <div>
         <div class="instructor-name">Matias Faure</div>
-        <div class="instructor-role">Analista político · Consultor de Tecnología</div>
+        <div class="instructor-role">Analista político · Consultor de tecnología</div>
         <div class="instructor-bio">
-          Doctorado en Economía Política en NYU. Consultor para empresas en procesos de automatización y manejo de información. Con experiencia dictando cursos de computación y teoría de juegos.
+          Magíster por la Universidad de Nueva York, con estudios de doctorado en Ciencia Política. Consultor para empresas en procesos de automatización y manejo de información. Con experiencia dictando cursos de computación y teoría de juegos.
         </div>
         <div class="instructor-tags">
-          <span class="instructor-tag">NYU Political Science</span>
+          <span class="instructor-tag">NYU · Ciencia Política</span>
           <span class="instructor-tag">Datos cuantitativos</span>
           <span class="instructor-tag">Automatización</span>
           <span class="instructor-tag">Perú</span>
@@ -1269,12 +1305,12 @@
                 <div class="portfolio-url">simulador.matiasfaure.com</div>
               </div>
             </a>
-            <a href="https://matiasfaure.com/peru-data" target="_blank" class="portfolio-card">
+            <a href="https://zealous-einstein-524f73.netlify.app/peru-data/" target="_blank" class="portfolio-card">
               <img class="portfolio-thumb" src="images/peru-data.png" alt="Perú en Datos">
               <div class="portfolio-body">
                 <div class="portfolio-title">Perú en Datos</div>
                 <div class="portfolio-desc">Colección de visualizaciones sobre estadísticas y territorio peruano.</div>
-                <div class="portfolio-url">matiasfaure.com/peru-data</div>
+                <div class="portfolio-url">versión archivada</div>
               </div>
             </a>
           </div>
@@ -1289,7 +1325,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2057668010484126069" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1308,7 +1344,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2055061017793548764" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1327,7 +1363,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2050060940125643147" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1346,7 +1382,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2045961726214951235" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1365,7 +1401,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2045680386827501604" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1384,7 +1420,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2044282221771509977" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1403,7 +1439,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2044767601474117686" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1422,7 +1458,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/2041679010455806380" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1441,7 +1477,7 @@
         <div class="tweet-slide">
           <a class="tweet-card" href="https://x.com/mati_faure/status/1978993703134855299" target="_blank">
             <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="https://pbs.twimg.com/profile_images/1849237696897507328/gr5QRyZd_bigger.jpg" alt="Matias Faure">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
@@ -1478,11 +1514,11 @@
     <div class="req-list reveal">
       <div class="req-item">
         <span class="req-arrow">→</span>
-        Laptop (Windows o Mac)
+        Laptop con Windows 10 u 11, o Mac con macOS 13 o posterior
       </div>
       <div class="req-item">
         <span class="req-arrow">→</span>
-        Suscripción de Claude Code — $20/mes (puedes cancelar después del curso)
+        Suscripción a Claude Pro — US$ 20 al mes (puedes cancelar después del curso)
       </div>
     </div>
 
@@ -1517,11 +1553,12 @@
 <div class="cta-block">
   <div class="container">
     <h2 class="reveal">¿Empezamos?</h2>
-    <p class="reveal">2 sesiones — presenciales en Lima o remotas. Cohortes corren con frecuencia. Escríbeme para conocer las próximas fechas disponibles.</p>
-    <a href="https://wa.me/51964847543?text=Hola%2C%20quiero%20registrar%20mi%20inter%C3%A9s%20en%20el%20Taller%20de%20Investigaci%C3%B3n%20Emp%C3%ADrica%20con%20IA" target="_blank" class="cta-btn reveal">
+    <p class="reveal">Sábados 23 y 30 de enero de 2027, de 9:00 am a 1:00 pm (hora de Lima). Remoto, por videollamada.</p>
+    <a href="https://wa.me/51964847543?text=Hola%2C%20quiero%20inscribirme%20en%20el%20Taller%20de%20Investigaci%C3%B3n%20Emp%C3%ADrica%20con%20IA%20del%2023%20y%2030%20de%20enero" target="_blank" class="cta-btn reveal">
       <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;margin-right:8px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      Registra tu interés
+      Inscríbete
     </a>
+    <p class="reveal" style="margin: 1.4rem 0 0; font-size: 0.95rem;"><a href="folleto.pdf" target="_blank" style="color: var(--accent); text-underline-offset: 3px;">Descargar el folleto (PDF)</a></p>
   </div>
 </div>
 
@@ -1529,6 +1566,7 @@
   <p>© 2026 Matias Faure &nbsp;·&nbsp; Taller de Investigación Empírica con IA</p>
 </footer>
 
+<script src="escenas3d/escenas.js"></script>
 <script>
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -1688,8 +1726,12 @@
       });
     }
 
+    const titulo3d = document.getElementById('escena-titulo');
+    const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     async function runTask(i) {
       const task = TASKS[i];
+      if (window.portada3d) { window.portada3d.nube(i); titulo3d.textContent = ''; }
       termTitle.textContent = task.title;
       termBody.innerHTML = '';
 
@@ -1725,8 +1767,10 @@
       termBody.appendChild(chartEl);
       await nextFrame();
       chartEl.classList.add('visible');
+      if (window.portada3d) { window.portada3d.ordena(i); titulo3d.textContent = task.chartTitle; }
+      if (sinMovimiento) return;
 
-      await sleep(6000);
+      await sleep(6500);
       runTask((i + 1) % TASKS.length);
     }
 
