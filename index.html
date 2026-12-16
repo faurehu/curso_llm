@@ -654,7 +654,7 @@
     /* ── PORTFOLIO ── */
     .portfolio-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1rem;
       margin-top: 0.8rem;
     }
@@ -718,6 +718,7 @@
       min-width: 0;
       display: flex;
       justify-content: center;
+      align-items: flex-start;
     }
     .tweet-card {
       background: var(--bg-card2);
@@ -790,6 +791,7 @@
     .tweet-card-stats {
       display: flex;
       gap: 1rem;
+      white-space: nowrap;
       font-family: var(--mono);
       font-size: 0.72rem;
       color: var(--text-muted);
@@ -990,6 +992,7 @@
     }
     @media (max-width: 560px) {
       .escena-orden { padding: 0 0.5rem; }
+      .tweet-card-footer { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
       .escena-orden canvas { height: 300px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -1289,6 +1292,14 @@
         <div style="margin-top: 1.8rem">
           <p class="section-label" style="margin-bottom: 0.7rem;">Proyectos recientes</p>
           <div class="portfolio-grid">
+            <a href="https://hemiciclo.matiasfaure.com" target="_blank" class="portfolio-card">
+              <img class="portfolio-thumb" src="images/hemiciclo.jpg" alt="Hemiciclo de la Cámara de Diputados en 3D">
+              <div class="portfolio-body">
+                <div class="portfolio-title">Hemiciclo en 3D</div>
+                <div class="portfolio-desc">Recorrido por la Cámara de Diputados: el escaño, las votaciones, los proyectos y las mociones de cada uno de los 130 diputados.</div>
+                <div class="portfolio-url">hemiciclo.matiasfaure.com</div>
+              </div>
+            </a>
             <a href="https://congreso.matiasfaure.com" target="_blank" class="portfolio-card">
               <img class="portfolio-thumb" src="images/congreso.png" alt="Análisis del Congreso 2021-2026">
               <div class="portfolio-body">
@@ -1319,81 +1330,25 @@
     </div>
 
     <div class="tweet-slider reveal">
-      <p class="section-label" style="margin-bottom: 1rem;">Hilos recientes</p>
+      <p class="section-label" style="margin-bottom: 1rem;">Publicaciones destacadas</p>
       <div class="tweet-track">
       <div class="tweet-slides-inner">
         <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2057668010484126069" target="_blank">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2059366377262092784" target="_blank">
             <div class="tweet-card-header">
               <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
-            <div class="tweet-card-text">Juntos Por el Perú ha estado surgiendo en la elección del distrito único nacional del senado, hasta tal punto que no está claro si Ahora Nación mantendrá sus 4 escaños. ¿Entrará finalmente @MirtyVas al senado? ¿O será reelecta la actual congresista @MargotPalaciosH?</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HI5EM4xWwAA7qar.jpg" alt="" loading="lazy">
+            <div class="tweet-card-text">En el periodo parlamentario 2021–2026, el Congreso vacó a 2 presidentes (Castillo y Boluarte), censuró a 6 ministros, interpeló al premier Adrianzén, eligió a 6 magistrados del TC y a un Defensor del Pueblo, inhabilitó a miembros de la JNJ y a una exfiscal de la Nación, y legisló en materia penal, electoral, ambiental y minera —entre muchas otras cosas controversiales. […]</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HJRWzeBWoAA7Wly.jpg" alt="" loading="lazy">
             <div class="tweet-card-footer">
-              <span class="tweet-card-date">22 de mayo, 2026</span>
+              <span class="tweet-card-date">26 de mayo, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>4</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>28</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>71</span>
-              </span>
-            </div>
-          </a>
-        </div>
-        <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2055061017793548764" target="_blank">
-            <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
-              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
-              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </div>
-            <div class="tweet-card-text">La mitad del Senado es de representación regional. Como analista político, la reforma siempre me hizo ruido: ¿por qué ceder la mitad de la cámara? Investigué. Lo que encontré podría ser la suerte o un acertado cálculo político, pero no se daba sin la incompetencia de muchos.</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HITT3WeWIAA2DYy.jpg" alt="" loading="lazy">
-            <div class="tweet-card-footer">
-              <span class="tweet-card-date">14 de mayo, 2026</span>
-              <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>15</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>90</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>251</span>
-              </span>
-            </div>
-          </a>
-        </div>
-        <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2050060940125643147" target="_blank">
-            <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
-              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
-              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </div>
-            <div class="tweet-card-text">Me pareció interesante revisar las tendencias en los cambios de población y especular sobre los efectos que tendrían el balance político costa-sur. Para empezar, así votamos en 2016 y 2021. Es bien sabido que el sur y el resto del país tienen una diferencia marcada.</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HHMHZjJXkAAf6pS.jpg" alt="" loading="lazy">
-            <div class="tweet-card-footer">
-              <span class="tweet-card-date">1 de mayo, 2026</span>
-              <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>3</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>34</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>159</span>
-              </span>
-            </div>
-          </a>
-        </div>
-        <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2045961726214951235" target="_blank">
-            <div class="tweet-card-header">
-              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
-              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
-              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </div>
-            <div class="tweet-card-text">Circula bastante un tipo de análisis donde se cuestiona que hayan mesas donde RLA y Sanchez obtuvieron votos bastante diferentes a lo esperado, generando sospechas de un fraude sistematizado. Repasemos qué es lo que hacen y luego hablemos sobre las debilidades en sus métodos.</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HGS24clW0AAJ7UE.jpg" alt="" loading="lazy">
-            <div class="tweet-card-footer">
-              <span class="tweet-card-date">19 de abril, 2026</span>
-              <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>17</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>217</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>445</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>176 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>65</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>1038</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>1491</span>
               </span>
             </div>
           </a>
@@ -1410,9 +1365,30 @@
             <div class="tweet-card-footer">
               <span class="tweet-card-date">19 de abril, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>69</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>473</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>1.1k</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>176 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>68</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>442</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>1077</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2064044407628710342" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">He caracterizado mi incertidumbre (y conclusión) en el siguiente cuadro.<br><br>Confío en mi modelo para los resultados en territorio nacional. El modelo aprende cómo vota en la segunda vuelta un elector que no es de RS o KF utilizando las actas que ya tenemos. Es bastante preciso. […]</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HKT1ZIwW8AATOnU.jpg" alt="" loading="lazy">
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">8 de junio, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>165 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>22</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>46</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>202</span>
               </span>
             </div>
           </a>
@@ -1429,66 +1405,169 @@
             <div class="tweet-card-footer">
               <span class="tweet-card-date">15 de abril, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>85</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>445</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>902</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>164 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>83</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>400</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>883</span>
               </span>
             </div>
           </a>
         </div>
         <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2044767601474117686" target="_blank">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2045961726214951235" target="_blank">
             <div class="tweet-card-header">
               <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
-            <div class="tweet-card-text">Harvey Colchado es el candidato con la mayor cantidad de votos preferenciales. Al 71.2% de actas, así se veía la distribución de sus votos. Tener en cuenta, las mesas que se instalaron tarde son las que aún no se contabilizan, por lo que no se reflejaría su apoyo en el sur.</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HGB4mXSW4AAy7Y1.jpg" alt="" loading="lazy">
+            <div class="tweet-card-text">Circula bastante un tipo de análisis donde se cuestiona que hayan mesas donde RLA y Sanchez obtuvieron votos bastante diferentes a lo esperado, generando sospechas de un fraude sistematizado. Repasemos qué es lo que hacen y luego hablemos sobre las debilidades en sus métodos.</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HGS24clW0AAJ7UE.jpg" alt="" loading="lazy">
             <div class="tweet-card-footer">
-              <span class="tweet-card-date">16 de abril, 2026</span>
+              <span class="tweet-card-date">19 de abril, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>2</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>20</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>47</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>76 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>16</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>199</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>443</span>
               </span>
             </div>
           </a>
         </div>
         <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/2041679010455806380" target="_blank">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2064502004886483308" target="_blank">
             <div class="tweet-card-header">
               <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
-            <div class="tweet-card-text">El voto preferencial determina qué candidatos, dentro de una lista partidaria, acceden finalmente a un escaño. ¿Cuántos eligen un partido solo por reconocer al candidato presidencial? ¿Cuántos lo hacen por un candidato congresal? El voto preferencial puede darnos pistas.</div>
-            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HFV2yniWkAE_FZ4.jpg" alt="" loading="lazy">
+            <div class="tweet-card-text">Sánchez tiene que obtener el 49% de los votos por contar en el exterior.<br><br>No va a suceder: los votos por contar en el exterior son mayormente de España, EE.UU, Chile y Argentina, donde Keiko obtuvo más de 57% en el 2021.</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HKaUiqRWgAAkK_D.jpg" alt="" loading="lazy">
             <div class="tweet-card-footer">
-              <span class="tweet-card-date">8 de abril, 2026</span>
+              <span class="tweet-card-date">9 de junio, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>1</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>1</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>3</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>67 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>31</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>97</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>516</span>
               </span>
             </div>
           </a>
         </div>
         <div class="tweet-slide">
-          <a class="tweet-card" href="https://x.com/mati_faure/status/1978993703134855299" target="_blank">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2061929080233005384" target="_blank">
             <div class="tweet-card-header">
               <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
               <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
               <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </div>
-            <div class="tweet-card-text">¿Por qué los peruanos protestamos tanto? Hablemos de representatividad con datos. Años de protestas, siempre por motivos distintos pero siempre con la misma raíz: los congresistas faltan a su deber. Hoy repaso una de las principales causas.</div>
-            <img class="tweet-card-media" src="images/protesta.jpg" alt="" loading="lazy">
+            <div class="tweet-card-text">Desde 2021, el congresista Roberto Sánchez (@RobertoSanchP) ha presentado 36 proyectos de ley como autor principal. 10 fueron promulgados.<br><br>No hay que quedarse sin revisar sus propuestas: legisló en DDHH, mujer, discapacidad, salud, agua, minería y transparencia.<br><br>Les traigo un resumen de los 23 PLs más sustantivos  🧵</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HJ1xkERWYAEK14l.jpg" alt="" loading="lazy">
             <div class="tweet-card-footer">
-              <span class="tweet-card-date">17 de octubre, 2025</span>
+              <span class="tweet-card-date">2 de junio, 2026</span>
               <span class="tweet-card-stats">
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>4</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>47</span>
-                <span class="tweet-card-stat"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>56</span>
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>44 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>34</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>343</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>695</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2055061017793548764" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">La mitad del Senado es de representación regional. Como analista político, la reforma siempre me hizo ruido: ¿por qué ceder la mitad de la cámara? Investigué. Lo que encontré podría ser la suerte o un acertado cálculo político, pero no se daba sin la incompetencia de muchos.</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HITT3WeWIAA2DYy.jpg" alt="" loading="lazy">
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">14 de mayo, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>32 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>15</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>92</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>250</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2121784292527231264" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">Encontré una matriz que me permite precisar qué considero un uso aceptable de la IA. Me parece útil para conversarlo con los equipos antes de empezar a colaborar en proyectos nuevos.<br><br>Les dejo la matriz vacía: ¿cómo la llenarían ustedes?</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HXIWcP9XkAA-eXO.jpg" alt="" loading="lazy">
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">14 de noviembre, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>25 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>2</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>5</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>143</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2067295582318703059" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">Me pidieron que revise patrones en el procesamiento de actas en el exterior para descartar irregularidades en su contabilidad. Después de revisar los datos, sigo sin ver ninguna prueba conclusiva del supuesto fraude. […]</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HLCCX2TWsAA5J4A.jpg" alt="" loading="lazy">
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">17 de junio, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>21 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>5</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>72</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>195</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2090638043866673229" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">Miren qué partidos votaron por insistencia para aprobar esta ley que hoy no les permite cambiar al comandante general.</div>
+            <img class="tweet-card-media" src="https://pbs.twimg.com/media/HQNwOH2W8AAz_JD.jpg" alt="" loading="lazy">
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">20 de agosto, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>17 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>6</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>314</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>666</span>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="tweet-slide">
+          <a class="tweet-card" href="https://x.com/mati_faure/status/2124642344683151587" target="_blank">
+            <div class="tweet-card-header">
+              <img class="tweet-card-avatar" src="images/perfil.jpg" alt="Matias Faure">
+              <div><div class="tweet-card-name">Matias Faure</div><div class="tweet-card-handle">@mati_faure</div></div>
+              <svg class="tweet-card-x" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="tweet-card-text">Keiko culpa al Estado que heredó, pero más de la mitad de sus designados en los primeros 100 días ya había trabajado para Boluarte, Jerí o Balcázar. Y el sector que más funcionarios le aportó fue la PCM de esos gobiernos.</div>
+            <div class="tweet-card-footer">
+              <span class="tweet-card-date">22 de noviembre, 2026</span>
+              <span class="tweet-card-stats">
+                <span class="tweet-card-stat" title="Vistas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>16 mil</span>
+                <span class="tweet-card-stat" title="Respuestas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>13</span>
+                <span class="tweet-card-stat" title="Reposteos"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>366</span>
+                <span class="tweet-card-stat" title="Me gusta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>574</span>
               </span>
             </div>
           </a>
@@ -1497,7 +1576,7 @@
       </div>
       <div class="tweet-nav">
         <button class="tweet-btn" id="tweet-prev">←</button>
-        <span class="tweet-counter" id="tweet-counter">1 / 9</span>
+        <span class="tweet-counter" id="tweet-counter">1 / 12</span>
         <button class="tweet-btn" id="tweet-next">→</button>
       </div>
     </div>
