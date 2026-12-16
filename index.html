@@ -171,7 +171,7 @@
       font-family: var(--mono);
       font-size: 0.78rem;
       line-height: 1.8;
-      min-height: 430px;
+      min-height: 474px;
     }
     .term-prompt {
       color: var(--text);
@@ -970,18 +970,16 @@
 
     /* ── MODELOS 3D ── */
     .container-ancho { max-width: 1120px; }
-    .escena-portada { display: none; width: 112%; height: 360px; margin: 0.6rem -6% 0; cursor: grab; touch-action: pan-y; }
-    .con-3d .escena-portada { display: block; }
-    .con-3d .hero-visual .term-body { min-height: 212px; }
-    .con-3d .hero-visual .term-chart { display: none; }
-    .escena-titulo { display: none; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; color: var(--text-dim); text-align: center; min-height: 1.6em; }
-    .con-3d .escena-titulo { display: block; }
+    .escena-orden { display: none; max-width: 1120px; margin: 2.6rem auto 0; padding: 0 2rem; }
+    .con-3d .escena-orden { display: block; }
+    .escena-orden canvas { display: block; width: 100%; height: 420px; cursor: grab; touch-action: pan-y; background: radial-gradient(ellipse at 50% 60%, rgba(58,67,112,0.42) 0%, transparent 68%); }
+    .escena-titulo { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.04em; color: var(--accent); text-align: center; min-height: 1.6em; margin: 0; }
     .casos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .caso { background: var(--bg); display: flex; flex-direction: column; }
     .caso-modelo { display: none; position: relative; background: radial-gradient(ellipse at 50% 62%, #1d2442 0%, #10152a 58%, var(--bg) 100%); }
     .con-3d .caso-modelo { display: block; }
     .caso-modelo canvas { display: block; width: 100%; height: 340px; cursor: grab; touch-action: pan-y; }
-    .escena-portada:active, .caso-modelo canvas:active { cursor: grabbing; }
+    .escena-orden canvas:active, .caso-modelo canvas:active { cursor: grabbing; }
     .modelo-rotulo { position: absolute; left: 1.6rem; bottom: 0.9rem; font-family: var(--mono); font-size: 0.7rem; color: var(--accent); pointer-events: none; font-variant-numeric: tabular-nums; }
     .caso-texto { padding: 1.4rem 1.6rem 1.8rem; }
     .caso-doble { grid-column: 1 / -1; display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; }
@@ -991,8 +989,8 @@
       .caso-modelo canvas { height: 290px; }
     }
     @media (max-width: 560px) {
-      .con-3d .hero-visual .term-body { min-height: 250px; }
-      .escena-portada { height: 270px; }
+      .escena-orden { padding: 0 0.5rem; }
+      .escena-orden canvas { height: 300px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .reveal, .hero *, .term-window { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
@@ -1066,8 +1064,6 @@
         </div>
         <div class="term-body" id="term-body"></div>
       </div>
-      <canvas class="escena-portada" id="escena-portada" role="img" aria-label="Modelo 3D: documentos sueltos que se ordenan en columnas hasta formar un gráfico"></canvas>
-      <p class="escena-titulo" id="escena-titulo" aria-live="off"></p>
     </div>
 
   </div>
@@ -1085,6 +1081,10 @@
     <p class="objetivo-note reveal">
       Esta clase te va a enseñar a usar Claude Code para estos propósitos, pero te permitirá conocer el potencial de los agentes de IA para también hacer otros tipos de tareas.
     </p>
+  </div>
+  <div class="escena-orden reveal">
+    <canvas id="escena-orden" role="img" aria-label="Modelo 3D: documentos sueltos que se ordenan en columnas hasta formar un gráfico"></canvas>
+    <p class="escena-titulo" id="escena-titulo" aria-live="off"></p>
   </div>
 </section>
 
@@ -1726,12 +1726,10 @@
       });
     }
 
-    const titulo3d = document.getElementById('escena-titulo');
     const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     async function runTask(i) {
       const task = TASKS[i];
-      if (window.portada3d) { window.portada3d.nube(i); titulo3d.textContent = ''; }
       termTitle.textContent = task.title;
       termBody.innerHTML = '';
 
@@ -1767,7 +1765,6 @@
       termBody.appendChild(chartEl);
       await nextFrame();
       chartEl.classList.add('visible');
-      if (window.portada3d) { window.portada3d.ordena(i); titulo3d.textContent = task.chartTitle; }
       if (sinMovimiento) return;
 
       await sleep(6500);
